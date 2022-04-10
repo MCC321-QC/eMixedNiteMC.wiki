@@ -1,0 +1,1 @@
+### To get support, head over to the [_Forum_](https://playnite.link/forum/thread-801.html) or the [_GitHub Discussions Page_](https://github.com/MCC321-QC/eMixedNiteMC/discussions).
