@@ -4,4 +4,11 @@
 as in the showcase screenshots. There will be a detailled wiki in the future,<br>
 so be sure to come back here from time to time.
 
-* [Playnite Settings](https://github.com/MCC321-QC/eMixedNiteMC/wiki/Playnite-Settings)
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li>
+      <a href="eMixedNiteMC-Settings">eMixedNiteMC Settings</a>
+    </li>
+  </ol>
+</details>
