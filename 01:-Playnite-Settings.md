@@ -1,3 +1,4 @@
+## Playnite
 ### General
 ![General](https://i.imgur.com/TeGFs2G.png)
 ### Advanced
