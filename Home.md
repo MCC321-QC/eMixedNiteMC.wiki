@@ -4,6 +4,7 @@
 as in the showcase screenshots. There will be a detailled wiki in the future,<br>
 so be sure to come back here from time to time.
 
+<br>
 <details>
   <summary>Table of Contents</summary>
   <ol>
