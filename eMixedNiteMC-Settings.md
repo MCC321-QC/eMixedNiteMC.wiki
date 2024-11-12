@@ -1,4 +1,4 @@
-[Return to Home](Home.md)
+[Return to Home](Home)
 
 ## Settings for QHD/2K display
 <details><summary>Show settings (Last updated for v3.90)</summary><ol>
