@@ -131,4 +131,8 @@
 ## Review Viewer
 ### General settings
 ![Review Viewer Settings](https://i.imgur.com/PwCJCsH.png)
-</ol></details><br>
+</ol></details>
+
+You will need to put [this file](files/Constants_1080p/Constants.xaml) in your theme installation folder overwriting the existing one. 
+This action will have to be done every time there is an update to eMixedNiteMC. This is only for having the default value of every constants in ThemeModifier at the right value for 1080p display. 
+You can discard this and change the settings yourself with ThemeModifier. QHD/2K values are already in the default Constant.xml file that come with the theme. (Last updated for v3.90)<br>
