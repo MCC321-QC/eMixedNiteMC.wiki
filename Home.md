@@ -12,6 +12,9 @@ so be sure to come back here from time to time.
       <a href="Home">Home</a>
     </li>
 	<li>
+      <a href="Introduction">Introduction</a>
+    </li>
+	<li>
       <a href="eMixedNiteMC-Settings">eMixedNiteMC Settings</a>
     </li>
   </ol>
