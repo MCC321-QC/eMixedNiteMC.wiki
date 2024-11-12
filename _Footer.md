@@ -1,1 +1,1 @@
-### To get support, head over to [_Discussion_](https://github.com/MCC321-QC/eMixedNiteMC/discussions) or [_Issue Tracker_](https://github.com/MCC321-QC/eMixedNiteMC/issues).
+**To get support, head over to [_Discussion_](https://github.com/MCC321-QC/eMixedNiteMC/discussions) or [_Issue Tracker_](https://github.com/MCC321-QC/eMixedNiteMC/issues).**
