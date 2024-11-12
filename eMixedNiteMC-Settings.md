@@ -64,7 +64,7 @@
 ## Game Relations
 ### General settings
 ![Game Relations Settings](assets/Settings_Images/Game_Relations.png)
-</ol></details>
+</ol></details><br>
 
 ## Settings for 1080p display
 <details><summary>Show settings (Last updated for v3.0)</summary><ol>
@@ -129,4 +129,4 @@
 ## Review Viewer
 ### General settings
 ![Review Viewer Settings](https://i.imgur.com/PwCJCsH.png)
-</ol></details>
+</ol></details><br>
