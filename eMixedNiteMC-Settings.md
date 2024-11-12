@@ -64,7 +64,7 @@
 ## Game Relations
 ### General settings
 ![Game Relations Settings](assets/Settings_Images/Game_Relations.png)
-</ol></details><br>
+</ol></details>
 
 ## Settings for 1080p display
 <details><summary>Show settings (Last updated for v3.0)</summary><ol>
