@@ -1,8 +1,6 @@
 ### _Welcome_ to the **eMixedNiteMC** wiki!
 
-> For now there's only screenshots of settings needed to achieve same result<br>
-as in the showcase screenshots. There will be a detailled wiki in the future,<br>
-so be sure to come back here from time to time.
+> I started to add some info on eMixedNiteMC, come back later to see the changes!
 
 <br>
 <details>
