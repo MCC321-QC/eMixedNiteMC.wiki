@@ -9,7 +9,10 @@ so be sure to come back here from time to time.
   <summary>Table of Contents</summary>
   <ol>
     <li>
-      <a href="eMixedNiteMC-Settings">eMixedNiteMC Settings</a>
+      <a href="Home.md">Home</a>
+    </li>
+	<li>
+      <a href="eMixedNiteMC-Settings.md">eMixedNiteMC Settings</a>
     </li>
   </ol>
 </details>
