@@ -1,7 +1,7 @@
 [Return to Home](Home)
 
 # How to reduce lag when using eMixedNiteMC
-### This theme can be heavy on the UI depending on the number of extensions you use. To offer all these options (almost a hundred), the theme must use a lot of triggers, images for all the banners and more. So we must be sure everything is optimized to ensure we have the smoothest experience possible while using eMixedNiteMC! After following this, you should see a noticeable change in performance if you were not already doing this.
+This theme can be heavy on the UI depending on the number of extensions you use. To offer all these options (almost a hundred), the theme must use a lot of triggers, images for all the banners and more. So we must be sure everything is optimized to ensure we have the smoothest experience possible while using eMixedNiteMC! After following this, you should see a noticeable change in performance if you were not already doing this.
 
 ## Step 1
 First I use the plugin [Game Media Processor](https://github.com/azuravian/playnite-gamemediaprocessor) from [azuravian](https://github.com/azuravian) with these settings to resize every images.
