@@ -15,6 +15,9 @@
 	<li>
       <a href="eMixedNiteMC-Settings">eMixedNiteMC Settings</a>
     </li>
+       <li>
+      <a href="Reduce-Lag">Reduce Lag</a>
+    </li>
   </ol>
 </details>
 <br>
