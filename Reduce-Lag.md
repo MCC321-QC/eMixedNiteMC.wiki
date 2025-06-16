@@ -16,12 +16,14 @@ First I use the plugin [Game Media Processor](https://github.com/azuravian/playn
 Be sure to use the "Resize" panel with both "Keep Aspect Ratio" and "Only Shrink" options enabled. That way it will only downsize any images that's bigger than the Width x Height chosen while keeping the original aspect ratio of the images so its not deformed.
 > Be sure to not check the Don't Backup Images option. So if you want to try different setting or did something wrong, you can revert the images back to default.
 
-![image_2024-10-20_213222104](https://github.com/user-attachments/assets/a41d93b6-3a67-44af-8ddb-684d66f33f2b)
+![Game Media Processor](assets/Reduce_Images/GameMediaProcessor.png)
 
 I use 2k resolution and the settings for resizing the images does not affect the quality. If you run on 4K, adjust the settings to get better images resolution.
 
 ## Step 2
 I then use the plugin [Image Cache Size Saver](https://github.com/darklinkpower/PlayniteExtensionsCollection) from [darklinkpower](https://github.com/darklinkpower) to ease up things a little bit more! I do this after I added a few games but technically you could do this anytime you add a game.
+
+![Image Cache Size Saver](assets/Reduce_Images/ImageCacheSizeSaver.png)
 
 To use the plugin, right-click on Playnite icon to show the menu, select extensions and choose the option under Image Cache Size Saver called Process Images in Cache. This can take a while for large library so be patient.
 
