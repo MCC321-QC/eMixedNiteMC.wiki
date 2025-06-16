@@ -31,5 +31,7 @@ The option is called Button with details under Appearance in the Add-ons menu. T
 
 After these step, if you still have a laggy UI, try disabling Background Changer if you use it or try disabling the option that shows data in GameView from Success Story and How Long to Beat (Options found in the Add-ons Menu).
 
+Its also good to know that when changing view, Grid View to Detail view for example, the UI will be laggy until Playnite restart.
+
 ## More
 You can find more information about this issue [here](https://github.com/MCC321-QC/eMixedNiteMC/issues/28)
