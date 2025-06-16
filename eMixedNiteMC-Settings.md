@@ -54,7 +54,7 @@
 ### Appearance
 ![Appearance1](assets/Settings_Images/SuccessStory2.png)
 ![Appearance2](assets/Settings_Images/SuccessStory3.png)
-## SystemChecker -UPDATED with v4.0-
+## SystemChecker -UPDATED v4.0-
 ### Appearance
 ![Appearance](assets/Settings_Images/SystemChecker.png)
 ## ThemeModifier
