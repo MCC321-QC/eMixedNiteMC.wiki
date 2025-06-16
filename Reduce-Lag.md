@@ -31,6 +31,8 @@ To use the plugin, right-click on Playnite icon to show the menu, select extensi
 After that we will make sure a specific option is disabled in the extension [System Checker](https://github.com/Lacro59/playnite-systemchecker-plugin).
 The option is called Button with details under Appearance in the Add-ons menu. This option alone make a big difference on certain game so if you experience lag while using eMixedNiteMC and are using System Checker, check to see if the option is disabled.
 
+![System Checker](assets/Reduce_Images/SystemChecker.png)
+
 After these step, if you still have a laggy UI, try disabling Background Changer if you use it or try disabling the option that shows data in GameView from Success Story and How Long to Beat (Options found in the Add-ons Menu).
 
 Its also good to know that when changing view, Grid View to Detail view for example, the UI will be laggy until Playnite restart.
