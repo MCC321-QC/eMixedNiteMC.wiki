@@ -16,7 +16,7 @@
       <a href="eMixedNiteMC-Settings">eMixedNiteMC Settings</a>
     </li>
         <li>
-      <a href="Completion-Statuses-names-translation">Completion Statuses translation</a>
+      <a href="Completion-Statuses-translation">Completion Statuses translation</a>
     </li>
         <li>
       <a href="Reduce-Lag">Reduce Lag</a>
