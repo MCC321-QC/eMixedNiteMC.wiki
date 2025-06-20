@@ -18,6 +18,9 @@
        <li>
       <a href="Reduce-Lag">Reduce Lag</a>
     </li>
+       <li>
+      <a href="Completion-Statuses-names-translation">Completion Statuses names translation</a>
+    </li>
   </ol>
 </details>
 <br>
